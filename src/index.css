@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #020617;
+}
+/* --- Shiki normalization --- */
+.shiki {
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap !important;   /* ⭐ wrap */
+  word-break: break-word !important;
+}
+
+.shiki code {
+  white-space: inherit;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
